@@ -1,1 +1,20 @@
-All Rights Reserved
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
+
+Copyright © 2026 RobotPomen. All rights reserved.
+
+This repository and all associated source code, designs, assets, documentation, and materials are proprietary and confidential to the copyright owner.
+
+No person or entity may, without prior written permission from the copyright owner:
+
+- Copy, reproduce, or redistribute any part of this repository.
+- Modify, adapt, or create derivative works.
+- Use this software for commercial or non-commercial purposes.
+- Publish, sublicense, sell, or otherwise make this software available to third parties.
+
+Access to this repository does not grant any license or ownership rights to its contents.
+
+All rights are reserved by the copyright owner, except where expressly authorized in writing.
+
+Unauthorized use, reproduction, distribution, or exploitation of this software is prohibited.
+
+THE SOFTWARE AND MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
